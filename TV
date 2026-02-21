@@ -1,0 +1,83 @@
+#EXTM3U
+#EXTINF:-1 group-title="한국채널" tvg-logo="https://i.imgur.com/Ev5JoBJ.png",TV Chosun 2
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="한국채널" tvg-logo="https://i.imgur.com/62EwaCG.png",TV Chosun
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_53_245B29EC.m3u8
+#EXTINF:-1 group-title="한국채널" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD370000134_20250402T010517SQUARE.png",TED
+https://jmp2.uk/stvp-KRBD370000134
+#EXTINF:-1 group-title="한국채널",TBS Seoul
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1 group-title="한국채널",SPOTV Prime
+https://k227.jk-cdn.com:443/watch/live.m3u8?video=spotv_on_540&sid=EQlmnOkHl5Esy6PNLmk1Sg1dVK1CKw2tkgZBj7nL&secret=dbbfb4a09b4bd1c862748c947b533db6&time=1765892639
+#EXTINF:-1 group-title="한국채널",SBS JTV
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 group-title="한국채널" tvg-logo="https://i.imgur.com/ABdmZMc.png",SBS G1
+http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 group-title="한국채널",SBS CJB
+http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
+#EXTINF:-1 group-title="한국채널",SBS
+http://180.69.60.42:8856/udp/239.192.67.98:49220
+#EXTINF:-1 group-title="한국채널",SBS
+http://koreatv.dothome.co.kr/sbs.php
+#EXTINF:-1 group-title="한국채널",SBS
+http://123.140.197.22/stream/1/play.m3u8
+#EXTINF:-1 group-title="한국채널",SBS
+http://43.137.43.57/get_channel.php?channel=sbs
+#EXTINF:-1 group-title="한국채널",NBS
+https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8
+#EXTINF:-1 group-title="한국채널" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC3200028P2_20250827T010055SQUARE.png",Mnet 월드 오브 스트릿 우먼 파이터 하이라이트
+https://jmp2.uk/stvp-KRBC3200028P2
+#EXTINF:-1 group-title="한국채널",MBN
+http://43.137.43.57/get_channel.php?channel=mbn
+#EXTINF:-1 group-title="한국채널" tvg-logo="https://kenpark76.github.io/logo/MBN.png",mbn
+https://wms2-kortv.akamaized.net/a_live/81992167/smil:20tv121.smil/chunklist_b2500000.m3u8
+#EXTINF:-1 group-title="한국채널",MBC드라마
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_222_FDACF704.m3u8
+#EXTINF:-1 group-title="한국채널",MBC
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:-1 group-title="한국채널",MBC
+http://180.69.60.42:8856/udp/239.192.67.101:49220
+#EXTINF:-1 group-title="한국채널" tvg-logo="https://kenpark76.github.io/logo/MBC.png",MBC
+http://koreatv.dothome.co.kr/mbc.php
+#EXTINF:-1 group-title="한국채널",MBC
+http://43.137.43.57/get_channel.php?channel=mbc
+#EXTINF:-1 group-title="한국채널",Korea TV
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 group-title="한국채널",KBSWORLD
+http://43.165.182.125/hls/KBSWORLD.m3u8
+#EXTINF:-1 group-title="한국채널",KBSstory
+http://43.165.182.125/hls/KBSstory.m3u8
+#EXTINF:-1 group-title="한국채널",KBSLIFE
+http://43.165.182.125/hls/KBSLIFE.m3u8
+#EXTINF:-1 group-title="한국채널",KBSDrama
+http://43.165.182.125/hls/KBSDrama.m3u8
+#EXTINF:-1 group-title="한국채널",KBS24
+http://43.165.182.125/hls/KBS24.m3u8
+#EXTINF:-1 group-title="한국채널",KBS2
+http://43.165.182.125/hls/KBS2.m3u8
+#EXTINF:-1 group-title="한국채널",KBS2
+http://180.69.60.42:8856/udp/239.192.67.99:49220
+#EXTINF:-1 group-title="한국채널",KBS1
+http://43.165.182.125/hls/KBS1.m3u8
+#EXTINF:-1 group-title="한국채널",KBS1
+http://180.69.60.42:8856/udp/239.192.67.100:49220
+#EXTINF:-1 group-title="한국채널",GCN24 Korean
+http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+#EXTINF:-1 group-title="한국채널",EBS+ 2
+http://ebsonairios.ebs.co.kr/plus2tablet500k/tablet500k/plus2tablet500k.index.m3u8
+#EXTINF:-1 group-title="한국채널",EBS+ 1
+http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8
+#EXTINF:-1 group-title="한국채널",EBS 키즈
+http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshijd
+#EXTINF:-1 group-title="한국채널",EBS 2
+http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
+#EXTINF:-1 group-title="한국채널",EBS 1
+http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
+#EXTINF:-1 group-title="한국채널",Btv
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_415_3B0A4DFF.m3u8
+#EXTINF:-1 group-title="한국채널" tvg-logo="https://i.imgur.com/sOoS7RQ.png",BTN TV
+https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
+#EXTINF:-1 group-title="한국채널",Arirang 아리랑
+http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+#EXTINF:-1 group-title="한국채널",ABN
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
