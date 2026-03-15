@@ -1,83 +1,75 @@
-#EXTM3U
-#EXTINF:-1 group-title="한국채널" tvg-logo="https://i.imgur.com/Ev5JoBJ.png",TV Chosun 2
-http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="한국채널" tvg-logo="https://i.imgur.com/62EwaCG.png",TV Chosun
-https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_53_245B29EC.m3u8
-#EXTINF:-1 group-title="한국채널" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD370000134_20250402T010517SQUARE.png",TED
-https://jmp2.uk/stvp-KRBD370000134
-#EXTINF:-1 group-title="한국채널",TBS Seoul
-https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-#EXTINF:-1 group-title="한국채널",SPOTV Prime
-https://k227.jk-cdn.com:443/watch/live.m3u8?video=spotv_on_540&sid=EQlmnOkHl5Esy6PNLmk1Sg1dVK1CKw2tkgZBj7nL&secret=dbbfb4a09b4bd1c862748c947b533db6&time=1765892639
-#EXTINF:-1 group-title="한국채널",SBS JTV
-http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
-#EXTINF:-1 group-title="한국채널" tvg-logo="https://i.imgur.com/ABdmZMc.png",SBS G1
-http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
-#EXTINF:-1 group-title="한국채널",SBS CJB
-http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
-#EXTINF:-1 group-title="한국채널",SBS
-http://180.69.60.42:8856/udp/239.192.67.98:49220
-#EXTINF:-1 group-title="한국채널",SBS
-http://koreatv.dothome.co.kr/sbs.php
-#EXTINF:-1 group-title="한국채널",SBS
-http://123.140.197.22/stream/1/play.m3u8
-#EXTINF:-1 group-title="한국채널",SBS
-http://43.137.43.57/get_channel.php?channel=sbs
-#EXTINF:-1 group-title="한국채널",NBS
-https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8
-#EXTINF:-1 group-title="한국채널" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC3200028P2_20250827T010055SQUARE.png",Mnet 월드 오브 스트릿 우먼 파이터 하이라이트
-https://jmp2.uk/stvp-KRBC3200028P2
-#EXTINF:-1 group-title="한국채널",MBN
-http://43.137.43.57/get_channel.php?channel=mbn
-#EXTINF:-1 group-title="한국채널" tvg-logo="https://kenpark76.github.io/logo/MBN.png",mbn
-https://wms2-kortv.akamaized.net/a_live/81992167/smil:20tv121.smil/chunklist_b2500000.m3u8
-#EXTINF:-1 group-title="한국채널",MBC드라마
-https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_222_FDACF704.m3u8
-#EXTINF:-1 group-title="한국채널",MBC
-http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
-#EXTINF:-1 group-title="한국채널",MBC
-http://180.69.60.42:8856/udp/239.192.67.101:49220
-#EXTINF:-1 group-title="한국채널" tvg-logo="https://kenpark76.github.io/logo/MBC.png",MBC
-http://koreatv.dothome.co.kr/mbc.php
-#EXTINF:-1 group-title="한국채널",MBC
-http://43.137.43.57/get_channel.php?channel=mbc
-#EXTINF:-1 group-title="한국채널",Korea TV
-https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
-#EXTINF:-1 group-title="한국채널",KBSWORLD
-http://43.165.182.125/hls/KBSWORLD.m3u8
-#EXTINF:-1 group-title="한국채널",KBSstory
-http://43.165.182.125/hls/KBSstory.m3u8
-#EXTINF:-1 group-title="한국채널",KBSLIFE
-http://43.165.182.125/hls/KBSLIFE.m3u8
-#EXTINF:-1 group-title="한국채널",KBSDrama
-http://43.165.182.125/hls/KBSDrama.m3u8
-#EXTINF:-1 group-title="한국채널",KBS24
-http://43.165.182.125/hls/KBS24.m3u8
-#EXTINF:-1 group-title="한국채널",KBS2
-http://43.165.182.125/hls/KBS2.m3u8
-#EXTINF:-1 group-title="한국채널",KBS2
-http://180.69.60.42:8856/udp/239.192.67.99:49220
-#EXTINF:-1 group-title="한국채널",KBS1
-http://43.165.182.125/hls/KBS1.m3u8
-#EXTINF:-1 group-title="한국채널",KBS1
-http://180.69.60.42:8856/udp/239.192.67.100:49220
-#EXTINF:-1 group-title="한국채널",GCN24 Korean
-http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
-#EXTINF:-1 group-title="한국채널",EBS+ 2
-http://ebsonairios.ebs.co.kr/plus2tablet500k/tablet500k/plus2tablet500k.index.m3u8
-#EXTINF:-1 group-title="한국채널",EBS+ 1
-http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8
-#EXTINF:-1 group-title="한국채널",EBS 키즈
-http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshijd
-#EXTINF:-1 group-title="한국채널",EBS 2
-http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
-#EXTINF:-1 group-title="한국채널",EBS 1
-http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
-#EXTINF:-1 group-title="한국채널",Btv
-https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_415_3B0A4DFF.m3u8
-#EXTINF:-1 group-title="한국채널" tvg-logo="https://i.imgur.com/sOoS7RQ.png",BTN TV
-https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
-#EXTINF:-1 group-title="한국채널",Arirang 아리랑
-http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
-#EXTINF:-1 group-title="한국채널",ABN
-https://vod2.abn.co.kr/IPHONE/abn.m3u8
+﻿#EXTM3U
+#EXTINF:-1 tvg-id="KBS-1", KBS-1
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=6PmjOWdPCzBJd9rjNkYHZttX71bN859hAOUj5axp&secret=905b846b2f71860138edec1110ac5032&time=1773577367
+#EXTINF:-1 tvg-id="KBS-2", KBS-2
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=fxULN42QuN4gpvmMnw39ftilU1i1mCiYiMpHcTbq&secret=272960476f8c457eb3f916f77f49e1e8&time=1773577393
+#EXTINF:-1 tvg-id="MBC", MBC
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=0CK6Jenm4Rl2833me06diAjk5wLfJrNyjfLt8Fnn&secret=0b6608c9a3a310e153e11a23b2a277ee&time=1773577418
+#EXTINF:-1 tvg-id="SBS", SBS
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=FPcaGAr2vd9ntt9IB2xXIFOGAfdnWRgYX0yGXGMB&secret=51f39ccba4b3d335fa32e8bf9123f8e6&time=1773577444
+#EXTINF:-1 tvg-id="JTBC", JTBC
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=YgzB7UILlttQDUlLhfizyKfVpL65xps3DNFCx2R3&secret=dd34671b8afbce4806525909306495c3&time=1773577470
+#EXTINF:-1 tvg-id="MBN", MBN
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=pDT04eGsQfjo1aAFMFP0LE6duF4ks7CVS3eGc4sV&secret=5f49fa8b1d17cc5a9650508390a7be5a&time=1773577496
+#EXTINF:-1 tvg-id="YTN", YTN
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=SSex1ADMlDOxzFSH3Bu9cg5peLSKkuBsvGxhWvjZ&secret=b14f816001c9bc55ee13a335588d0a8c&time=1773577521
+#EXTINF:-1 tvg-id="KBS%20N%20%EC%8A%A4%ED%8F%AC%EC%B8%A0", KBS%20N%20%EC%8A%A4%ED%8F%AC%EC%B8%A0
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=euKjxD1LrotmsphDo7S1Tkp8Okv4eyxaYIaIXkIb&secret=17ce391498cc0a947572b60dbc7a87b6&time=1773577547
+#EXTINF:-1 tvg-id="MBC%EC%8A%A4%ED%8F%AC%EC%B8%A0", MBC%EC%8A%A4%ED%8F%AC%EC%B8%A0
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=NOQMlWsmu7z1IGqRQicgz8zOUpYHgWgChzD7z7PS&secret=07a500794299ba22afa3b8113af196ae&time=1773577573
+#EXTINF:-1 tvg-id="SBS%EC%8A%A4%ED%8F%AC%EC%B8%A0", SBS%EC%8A%A4%ED%8F%AC%EC%B8%A0
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=hWi1cRbrfFvMnbia9RI7yHMPVFdn3hiAYoMAm3nE&secret=ea7a51b43cf32e7b055be13306c324ec&time=1773577598
+#EXTINF:-1 tvg-id="SBS%EA%B3%A8%ED%94%84", SBS%EA%B3%A8%ED%94%84
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=EBXZdJEDAWeAYAWZLiHPmqMuuLPfX25SUBuhYKUW&secret=d76b67c5e9333eb4b520a8ee3e71783c&time=1773577624
+#EXTINF:-1 tvg-id="SPOTV", SPOTV
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=DcbatVXGCvitdgvLNJQ7Gmf52uknL5jfmDGxrCri&secret=6f6c7f774708356d89595ba9b6d16319&time=1773577650
+#EXTINF:-1 tvg-id="SPOTV%202", SPOTV%202
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=2Lh9w3IjPfk7KNQ82BzBZCr0VH1q0LtSBxV2dFIc&secret=3a6fe61969b22599bccb30c6a1a77954&time=1773577676
+#EXTINF:-1 tvg-id="TVN%20SPORTS", TVN%20SPORTS
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=jXSJwRUYFTAmBYHOu6Gzmr7qxznrOQaZbzTMx8fa&secret=6fd3e69ff0cba8dff9d3a691b78e85f7&time=1773577702
+#EXTINF:-1 tvg-id="TVN", TVN
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=q5aNAYQf9esklz5PgYVqwdf4fZ4PcX1A1FMHmQU3&secret=c60d1f7a261e066ed73c08ffe4b88e20&time=1773577728
+#EXTINF:-1 tvg-id="TVN%20SHOW", TVN%20SHOW
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=hOK1LdX7SCm019KeWgvENSwsbAAsUOaNg6aYZrJ8&secret=6e3cb1855ef8530d8d2b833ef8fd747a&time=1773577754
+#EXTINF:-1 tvg-id="MBC%20ON", MBC%20ON
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=lxlITCo59QTsfymXwMsBxmuzXqQPoyrWM2dyUCAd&secret=b9987a409579e227f407ad86cd49a8e9&time=1773577780
+#EXTINF:-1 tvg-id="EBS-1", EBS-1
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=prUugpxhrYfF4Z20tMLq17bLh2Ef2TvBBjyekKg6&secret=ee9381bdaa21fc454b2b605930b18feb&time=1773577806
+#EXTINF:-1 tvg-id="EBS%202", EBS%202
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=3SMFP5DQpHKN3StI6Br6lfu5QHCHXGcWluwpQWBE&secret=0b0839661ceb6ab77130aff825036ad8&time=1773577832
+#EXTINF:-1 tvg-id="SPOTV%20GOLF%20AND%20HEALTH", SPOTV%20GOLF%20AND%20HEALTH
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=ha9Dvzpr7eVrS9ft6taOo25D5R7cwIFO8ypZVsVd&secret=eb0777c3663b02ec9d82bcdd292ebc3d&time=1773577857
+#EXTINF:-1 tvg-id="SPOTV%20PRIME", SPOTV%20PRIME
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=Kq1c0VCJtaKuxbiZefTjhfc0jLzi6r2TcGXHxdwF&secret=e26bf2167d48030619405190cb7ea8ae&time=1773577883
+#EXTINF:-1 tvg-id="SPOTV%20PRIME%201", SPOTV%20PRIME%201
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=3auTvNawaQHMYMYcGQBUx6JjtOkROETIASP62aSw&secret=ce54fbfb1f833661b948d0dc3eb72df9&time=1773577909
+#EXTINF:-1 tvg-id="SPOTV%20PRIME%202", SPOTV%20PRIME%202
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=BlErzgrOJb2nh1KXBGKOFGHJSBNmYgyvmRQcFyuH&secret=a7dec0fe1f253de89a7f35f165a56271&time=1773577935
+#EXTINF:-1 tvg-id="KBS%20DRAMA", KBS%20DRAMA
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=j9jRbsoSqy8qt9Ys6XbkvZjsYut5G9DWULhIJJUm&secret=f3b9ab4a51725b300324bff0b3e595cd&time=1773577961
+#EXTINF:-1 tvg-id="SBS%20PLUS", SBS%20PLUS
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=uagNSGjE7TZKXfupQxK1Z4LxmExSDXMa0P333nHG&secret=f277b3804134ec3404866e2b9455ae6c&time=1773577986
+#EXTINF:-1 tvg-id="KBS1%20HD", KBS1%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=JWseI8YmMLsMO5kYSXdR6k4TKbizftrPVwJF6SF9&secret=b3bc20eb1a72a42ae011de9039e37372&time=1773578012
+#EXTINF:-1 tvg-id="KBS2%20HD", KBS2%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=jrFjbw77yefdzKotYMfHu9KJiKVIJWcsNlqNZz4A&secret=2709b7c146d81419c1ce6ea4534e758c&time=1773578038
+#EXTINF:-1 tvg-id="MBC%20HD", MBC%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=VLgYDAi6hLQdSTpyVsT8SvnLaZoneVV5n52EBN3x&secret=f96d4f5e9df65f2cecca5e8d3a1f36f8&time=1773578064
+#EXTINF:-1 tvg-id="SBS%20HD", SBS%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=ZaaQqeWNbggJdqyhu18rs6aAnPWNuWTPpjTMiBs9&secret=2ec9e93ad959ed3b671aae4a63e11de5&time=1773578089
+#EXTINF:-1 tvg-id="KBS%20N%20%EC%8A%A4%ED%8F%AC%EC%B8%A0%20HD", KBS%20N%20%EC%8A%A4%ED%8F%AC%EC%B8%A0%20HD
+http://k227.jk-cdn.com/watch/live.m3u8?video=kbs_n_sports_540&sid=6HjrNv6nOGTo2IQdOFwKGM7lGvjaLjjmdhpikQNo&secret=0c1e5183ff82676733c409d87128e129&time=1773578115
+#EXTINF:-1 tvg-id="MBC%EC%8A%A4%ED%8F%AC%EC%B8%A0%20HD", MBC%EC%8A%A4%ED%8F%AC%EC%B8%A0%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=Fhx3qPjJ4cy2F5WZry6GEiYqL053D6ZS92SxRTVw&secret=0a0007dc0ea7339a46a03a3e677dc33c&time=1773578141
+#EXTINF:-1 tvg-id="SBS%EC%8A%A4%ED%8F%AC%EC%B8%A0%20HD", SBS%EC%8A%A4%ED%8F%AC%EC%B8%A0%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=0fasqDUvJqXiicPAcfgQV1xvYUYfG8mJHLFiSZFc&secret=325ad1520dc0e81bf5179aea701f86c3&time=1773578166
+#EXTINF:-1 tvg-id="SBS%EA%B3%A8%ED%94%84%20HD", SBS%EA%B3%A8%ED%94%84%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=aqLXvuWmeektbviEC5MG2ZuOcaxrezozcQ7XKmXX&secret=4fd50d7d27364c15db5f62f6d26159cb&time=1773578192
+#EXTINF:-1 tvg-id="SPOTV%20HD", SPOTV%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=dv79Bd5h3mnxTmlnNVT5tGFxw041nodPEWKfKKw1&secret=bc6cef69aca51169e5dfdc5bd935929f&time=1773578218
+#EXTINF:-1 tvg-id="SPOTV%202%20HD", SPOTV%202%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=q0sDJf0I04xOnikwMhAlf1znEFbknZD6IGpvZeeX&secret=76cef6850f7ced39e30ed3fe2ce96adc&time=1773578244
+#EXTINF:-1 tvg-id="SPOTV%20PRIME", SPOTV%20PRIME
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=QxClejUA8neT1NvsH3SezHfwMwFmvptwmEMj0dfv&secret=bbb37a0156d1d5b994f21cf28bf7da17&time=1773578270
+#EXTINF:-1 tvg-id="SPOTV%20ON%20HD", SPOTV%20ON%20HD
+http://k227.jk-cdn.com/playlist/live.m3u8?sid=dcDkpkVNqSUdaSiIbwZO9CD8g4M4swvFevu3L4Or&secret=e27e45720295c996ff9753452b4bd4f7&time=1773578296
